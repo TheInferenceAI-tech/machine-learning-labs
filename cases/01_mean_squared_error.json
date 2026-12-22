@@ -1,0 +1,55 @@
+[
+  {
+    "name": "hand_calculation",
+    "args": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": 2.5
+  },
+  {
+    "name": "perfect",
+    "args": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": 0
+  },
+  {
+    "name": "mismatch",
+    "args": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "empty",
+    "args": [
+      [],
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

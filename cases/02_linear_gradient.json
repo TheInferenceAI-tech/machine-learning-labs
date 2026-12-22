@@ -1,0 +1,60 @@
+[
+  {
+    "name": "two_points",
+    "args": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      0,
+      0
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "intercept": -8,
+      "slope": -13
+    }
+  },
+  {
+    "name": "at_solution",
+    "args": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      1,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "intercept": 0,
+      "slope": 0
+    }
+  },
+  {
+    "name": "mismatch",
+    "args": [
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      0,
+      0
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

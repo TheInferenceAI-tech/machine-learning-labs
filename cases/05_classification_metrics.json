@@ -1,0 +1,88 @@
+[
+  {
+    "name": "mixed",
+    "args": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "tn": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    }
+  },
+  {
+    "name": "no_positives",
+    "args": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    }
+  },
+  {
+    "name": "perfect",
+    "args": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  },
+  {
+    "name": "bad_label",
+    "args": [
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

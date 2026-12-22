@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repository": "machine-learning-labs",
+  "edition": "0.1.0",
+  "python": ">=3.11",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "A baseline loss you can calculate",
+      "function": "mean_squared_error",
+      "lecture": "lessons/01-mean-squared-error.md",
+      "exercise": "exercises/01_mean_squared_error.py",
+      "cases": "cases/01_mean_squared_error.json"
+    },
+    {
+      "id": "02",
+      "title": "Derive and check a gradient",
+      "function": "linear_gradient",
+      "lecture": "lessons/02-linear-gradient.md",
+      "exercise": "exercises/02_linear_gradient.py",
+      "cases": "cases/02_linear_gradient.json"
+    },
+    {
+      "id": "03",
+      "title": "Fit a model and keep evaluation separate",
+      "function": "fit_linear",
+      "lecture": "lessons/03-fit-linear.md",
+      "exercise": "exercises/03_fit_linear.py",
+      "cases": "cases/03_fit_linear.json"
+    },
+    {
+      "id": "04",
+      "title": "Nearest neighbors and deterministic ties",
+      "function": "knn_predict",
+      "lecture": "lessons/04-knn-predict.md",
+      "exercise": "exercises/04_knn_predict.py",
+      "cases": "cases/04_knn_predict.json"
+    },
+    {
+      "id": "05",
+      "title": "Read a confusion matrix before its score",
+      "function": "classification_metrics",
+      "lecture": "lessons/05-classification-metrics.md",
+      "exercise": "exercises/05_classification_metrics.py",
+      "cases": "cases/05_classification_metrics.json"
+    }
+  ]
+}
