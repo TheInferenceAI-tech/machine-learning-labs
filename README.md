@@ -26,6 +26,9 @@ No dependency installation or account is required. `--solutions` should print 5 
 
 ## Curriculum
 
+![Learning path: loss & gradient, then fit a baseline, then evaluate](assets/learning-path.svg)
+
+
 Each unit follows **understand → implement → test → explain**. Read in order or choose a unit whose prerequisites you can already demonstrate.
 
 | Unit | Lecture and worked example | Exercise | Test contract |
@@ -35,6 +38,13 @@ Each unit follows **understand → implement → test → explain**. Read in ord
 | 03 | [Fit a model and keep evaluation separate](lessons/03-fit-linear.md) | [Implement](exercises/03_fit_linear.py) | [Cases](cases/03_fit_linear.json) |
 | 04 | [Nearest neighbors and deterministic ties](lessons/04-knn-predict.md) | [Implement](exercises/04_knn_predict.py) | [Cases](cases/04_knn_predict.json) |
 | 05 | [Read a confusion matrix before its score](lessons/05-classification-metrics.md) | [Implement](exercises/05_classification_metrics.py) | [Cases](cases/05_classification_metrics.json) |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Classical machine learning track](https://theinferenceai.tech/learn/classical-machine-learning)
+- [Practice evaluation: precision at k](https://theinferenceai.tech/problems/precision-at-k)
 
 ## How to practice
 
